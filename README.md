@@ -1,2 +1,2 @@
-# STI-BacWeb-Education.github.io
+# sti-bacweb-education.github.io
 création de formulaires
