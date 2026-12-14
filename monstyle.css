@@ -1,0 +1,56 @@
+header{background-color: #F60;
+	margin-bottom: 15px;
+	height:100px;
+}
+
+aside{width:20%;
+	height: 740px;
+	float:right;
+	background-image:url("aside.jpg") ;
+	background-size:cover;
+}
+section{width: 80%;
+	height: 740px;
+	float:left;
+	
+}
+	h1{text-align:center;color:white;}
+		
+a{float:right;font-weight:bold;
+
+text-decoration:none;color:black;
+margin-right:70px;}	
+a:hover{color:white;}
+footer{
+display:inline-block;
+	font-size:10px;
+	
+	background-color:black ;
+	width: 100%;
+
+}
+.video{width:100%;height:100%;}
+p{color:gold; font-size:18px; padding-left:10px;}
+div{margin-top:22px;
+cursor:pointer;
+color:yellow;
+font-weight:bold;
+font-size:26px;
+text-align:center;}
+h2{text-align:left;
+ padding-left:20px;
+color:white;
+
+}
+#d1{color:coral;}
+#d2{color:lightblue;}
+img{width:95%;height:200px;
+
+padding:10px;
+
+}
+details{color:aqua;
+cursor:help;
+margin-top:20px;
+}
+span{color :aqua;}
