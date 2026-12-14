@@ -1,7 +1,7 @@
 function chargervideo(x) {
 	 source=document.getElementById('v');
 	if (x==0) {
-		source.src='StylesCSS3.mp4';
+		source.src='stylesCSS3.mp4';
 		
 		
 }
